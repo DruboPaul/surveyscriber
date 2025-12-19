@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Build outputs
+target/
+dist/
+build/
+*.spec
+
+# Binaries
+binaries/surveyscriber-backend-*
+*.exe
+
+# Data files (user-generated)
+data/batches/
+data/outputs/
+data/uploads/
+*.db
+*.sqlite
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Backups
+Backup/
+*_backup/
